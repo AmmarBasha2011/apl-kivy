@@ -1,6 +1,6 @@
 {
   "name": "kivy",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "مكتبة kivy للغة APL",
   "description": "واجهات متعددة المنصات. كلمات عربية للغة APL تلف حزمة kivy.",
   "entry": "kivy_funcs.py",
