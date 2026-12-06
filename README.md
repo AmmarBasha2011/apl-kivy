@@ -24,7 +24,7 @@ pip install kivy
 
 ## الكلمات اللي بتضيفها
 
-**3019 عنصراً عربياً** (الدوال: 2361، الثوابت: 658).
+**3013 عنصراً عربياً** (الدوال: 2355، الثوابت: 658).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -283,12 +283,6 @@ pip install kivy
 | `كيفي_تولس_جاليري_ماك_ديتيل_باج` | `kivy.tools.gallery.make_detail_page` | دالة |
 | `كيفي_تولس_جاليري_ماك_فهرس` | `kivy.tools.gallery.make_index` | دالة |
 | `كيفي_تولس_جاليري_ينهانك_معلومات_ديسكريبتيون` | `kivy.tools.gallery.enhance_info_description` | دالة |
-| `كيفي_تولس_جينيرات_يكونس_كونفيرتير` | `kivy.tools.generate-icons.Converter` | دالة |
-| `كيفي_تولس_جينيرات_يكونس_كونفيرتير_شغّل` | `kivy.tools.generate-icons.Converter.run` | دالة |
-| `كيفي_تولس_جينيرات_يكونس_كونفيرتير_كرر` | `kivy.tools.generate-icons.Converter.iterate` | دالة |
-| `كيفي_تولس_جينيرات_يكونس_كونفيرتير_كونفيرت_إلى` | `kivy.tools.generate-icons.Converter.convert_to` | دالة |
-| `كيفي_تولس_جينيرات_يكونس_كونفيرتير_ينسور_كواليتي` | `kivy.tools.generate-icons.Converter.ensure_quality` | دالة |
-| `كيفي_تولس_ستوب_جل_ديبوج_ريبلاك` | `kivy.tools.stub-gl-debug.replace` | دالة |
 | `كيفي_تولس_كوفيراج_كوفيراج_KV_بارسير` | `kivy.tools.coverage.CoverageKVParser` | دالة |
 | `كيفي_تولس_كوفيراج_كوفيراج_KV_بارسير_جلب_كوفيراج_أسطر` | `kivy.tools.coverage.CoverageKVParser.get_coverage_lines` | دالة |
 | `كيفي_تولس_كوفيراج_كوفيراج_KV_بارسير_يكسيكوت_ديريكتيفيس` | `kivy.tools.coverage.CoverageKVParser.execute_directives` | دالة |
