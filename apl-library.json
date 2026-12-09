@@ -1,18 +1,19 @@
 {
-  "name": "kivy",
-  "version": "1.1.0",
-  "title": "مكتبة kivy للغة APL",
-  "description": "واجهات متعددة المنصات. كلمات عربية للغة APL تلف حزمة kivy.",
-  "entry": "kivy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kivy"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kivy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kivy"
+ "name": "kivy",
+ "version": "1.1.0",
+ "title": "مكتبة kivy للغة APL",
+ "description": "واجهات متعددة المنصات. كلمات عربية للغة APL تلف حزمة kivy.",
+ "entry": "kivy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kivy"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kivy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kivy",
+ "package": "Kivy"
 }
